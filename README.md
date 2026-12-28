@@ -2,6 +2,8 @@
 
 A Python CLI tool that calculates the geographic midpoint for **2 or more friends** and discovers nearby public hangout spots (cafés, parks, libraries, malls, and cultural landmarks) using the **Google Places API (New)**.
 
+## If You Love This Please [Buy Me a Coffee](https://buymeacoffee.com/ashhar996ar)
+
 ## Features
 
 * **Dynamic Group Support:** Enter locations for any number of friends (`2`, `3`, `4+`).
